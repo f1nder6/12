@@ -1,0 +1,47 @@
+header{
+    background: url(../img/header.bibip.jpg) no-repeat center/cover;
+    height: 750px;
+}
+
+header h2{
+    font-size: 60px;
+    color: #fff;
+}
+
+section img{
+    width: 100%;
+    height: 250px;
+}
+
+section h2{
+    display: flex;
+    justify-content: center;
+    padding-top: 42px;
+    padding-bottom: 55px;
+    color: #445161;
+    font-size: 30px;
+}
+
+section h3{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 31px;
+    color: #445161;
+    font-size: 30px;
+}
+
+section p{
+    padding-top: 28px;
+    color: #333333;
+}
+
+footer{
+    margin-top: 58px;
+    background: url(../img/niz.jpg) no-repeat center/cover;
+}
+
+footer h1{
+    text-align: center;
+    color: #fff;
+    font-size: 30px;
+}
